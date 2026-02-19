@@ -1,0 +1,4 @@
+#include <winuser.h>
+
+// 嵌入清单文件以请求管理员权限
+1 24 "../project01.manifest"
